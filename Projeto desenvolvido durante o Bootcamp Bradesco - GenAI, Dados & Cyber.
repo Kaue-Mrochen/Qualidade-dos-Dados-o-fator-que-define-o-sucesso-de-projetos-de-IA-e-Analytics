@@ -1,0 +1,402 @@
+Qualidade-dos-Dados-o-fator-que-define-o-sucesso-de-projetos-de-IA-e-Analytics
+
+Projeto desenvolvido durante o Bootcamp Bradesco - GenAI, Dados & Cyber
+
+Este projeto apresenta um estudo sobre **Qualidade de Dados (Data Quality)** utilizando o NotebookLM como ferramenta de aprendizagem ativa, combinando curadoria de fontes técnicas, engenharia de prompts e organização do conhecimento.
+
+Contexto
+
+Com a evolução da Inteligência Artificial e da análise de dados, a qualidade dos dados tornou-se essencial para decisões confiáveis. Neste projeto, utilizei o NotebookLM para estudar Data Quality por meio de fontes técnicas, produzindo resumos, explorando conceitos com engenharia de prompts e consolidando um material de apoio para estudos.
+
+
+Objetivos
+ 
+Este caderno temático possui como objetivos:
+
+- Compreender os principais conceitos relacionados à Qualidade de Dados;
+- Identificar como dados inconsistentes podem impactar decisões estratégicas;
+- Entender a relação entre Data Quality, Analytics e Inteligência Artificial;
+- Conhecer as principais dimensões da qualidade dos dados;
+- Explorar boas práticas de Governança de Dados;
+- Desenvolver habilidades de pesquisa utilizando Inteligência Artificial como ferramenta de aprendizagem;
+- Criar um material de estudo reutilizável para futuras revisões.
+
+
+Curadoria de Fontes
+
+Para construção deste estudo foram selecionadas fontes técnicas, acadêmicas e materiais de empresas referência em tecnologia e dados
+
+Artigos e PDFs
+
+1. Data Quality Assessment: Challenges and Opportunities
+
+Artigo científico que aborda desafios atuais da avaliação da qualidade dos dados, principalmente em ambientes de Inteligência Artificial
+
+https://arxiv.org/pdf/2403.00526.pdf
+
+
+2. A Survey on Data Quality Dimensions and Tools for Machine Learning
+
+Pesquisa sobre dimensões de qualidade de dados e ferramentas utilizadas em projetos de Machine Learning
+
+https://arxiv.org/pdf/2406.19614.pdf
+
+
+3. A Survey of Open-Source Data Quality Tools
+
+Estudo comparativo sobre ferramentas open source aplicadas à qualidade de dados
+
+https://arxiv.org/pdf/2407.18649.pdf
+
+
+Documentações Técnicas
+
+IBM - Data Quality Dimensions
+
+Referência sobre as principais dimensões da qualidade dos dados
+
+https://www.ibm.com/think/topics/data-quality-dimensions
+
+
+AWS - Data Quality Checks
+
+Material sobre validações de qualidade aplicadas em pipelines de dados
+
+https://docs.aws.amazon.com/prescriptive-guidance/latest/modern-data-centric-use-cases/data-quality-checks.html
+
+
+DAMA International - Data Management Dictionary
+
+Glossário utilizado como referência para conceitos de Governança e Gestão de Dados
+
+https://dama.org/learning-resources/dama-dictionary-of-data-management/
+
+
+Vídeos utilizados
+
+IBM Technology - Data Quality
+
+Conteúdo sobre conceitos e importância da qualidade dos dados
+
+https://www.youtube.com/results?search_query=IBM+Technology+Data+Quality
+
+
+Google Cloud Tech - Data Governance
+
+Conteúdo sobre Governança de Dados e boas práticas
+
+https://www.youtube.com/results?search_query=Google+Cloud+Data+Governance
+
+
+Engenharia de Prompts
+
+Durante o estudo utilizando NotebookLM foram elaborados prompts estratégicos para extrair melhores informações das fontes
+
+
+
+Prompt 1
+
+Explique Qualidade de Dados para alguém que deseja trabalhar como Analista de Dados
+
+Resultado:
+
+Gerou uma visão introdutória sobre os conceitos fundamentais de Data Quality.
+
+
+
+Prompt 2
+
+Quais são as principais dimensões da Qualidade de Dados?
+
+Resultado:
+
+Identificação dos principais pilares:
+
+- Precisão;
+- Completude;
+- Consistência;
+- Atualidade;
+- Validade;
+- Unicidade.
+
+---
+
+ Prompt 3
+
+Como dados ruins impactam modelos de Machine Learning?
+
+### Resultado:
+
+Identificação dos principais impactos:
+
+- Redução da precisão dos modelos;
+- Aumento de vieses;
+- Decisões incorretas;
+- Maior risco operacional.
+
+
+Prompt 4
+
+Explique Data Quality utilizando exemplos do setor bancário.
+
+### Resultado:
+
+A resposta trouxe aplicações práticas relacionadas a:
+
+- análise de crédito;
+- prevenção de fraudes;
+- cadastro de clientes;
+- personalização de ofertas.
+
+
+Prompt 5
+
+Faça um resumo estruturado dividido em conceitos, aplicações, benefícios e desafios.
+
+Resultado:
+
+Gerou um material mais organizado e adequado para revisão.
+
+
+
+Cicatrizes (Troubleshooting)
+
+Durante o desenvolvimento do projeto foi identificado que a qualidade das respostas da Inteligência Artificial depende diretamente da qualidade dos prompts utilizados.
+
+
+## Teste 1
+
+### Prompt inicial:
+
+"Explique Data Quality."
+
+### Problema encontrado:
+
+Resposta muito genérica e sem contexto de aplicação.
+
+### Melhoria aplicada:
+
+"Explique Data Quality considerando instituições financeiras."
+
+### Resultado:
+
+Resposta mais contextualizada, relacionando conceitos técnicos com situações reais do mercado.
+
+---
+
+## Teste 2
+
+### Prompt inicial:
+
+"Faça um resumo."
+
+### Problema encontrado:
+
+Resumo superficial.
+
+### Melhoria aplicada:
+
+"Faça um resumo estruturado dividido em conceitos, aplicações, benefícios e desafios."
+
+### Resultado:
+
+Maior organização e facilidade de aprendizado.
+
+---
+
+## Teste 3
+
+### Prompt inicial:
+
+"Liste conceitos importantes."
+
+### Problema encontrado:
+
+Apresentação apenas de termos técnicos.
+
+### Melhoria aplicada:
+
+"Explique cada conceito utilizando exemplos práticos de bancos e empresas de tecnologia."
+
+### Resultado:
+
+Maior compreensão dos conceitos estudados.
+
+---
+
+# 📖 Miniguia de Estudo
+
+# O que é Data Quality?
+
+Qualidade de Dados representa o conjunto de práticas utilizadas para garantir que os dados sejam confiáveis, completos, corretos e adequados para utilização em processos analíticos e decisões de negócio.
+
+---
+
+# Principais Dimensões da Qualidade de Dados
+
+## Precisão
+
+Garante que os dados representam corretamente a realidade.
+
+Exemplo:
+
+Uma renda cadastrada incorretamente pode influenciar uma decisão de crédito.
+
+---
+
+## Completude
+
+Avalia se todas as informações necessárias estão disponíveis.
+
+Exemplo:
+
+Cadastro sem informações essenciais do cliente.
+
+---
+
+## Consistência
+
+Garante que os dados não apresentam conflitos entre sistemas.
+
+Exemplo:
+
+Informações diferentes do mesmo cliente em bases distintas.
+
+---
+
+## Atualidade
+
+Verifica se os dados estão atualizados.
+
+Exemplo:
+
+Contato antigo ou endereço desatualizado.
+
+---
+
+## Validade
+
+Confirma se os dados seguem regras estabelecidas.
+
+Exemplo:
+
+CPF, telefone ou datas em formatos inválidos.
+
+---
+
+## Unicidade
+
+Evita registros duplicados.
+
+Exemplo:
+
+O mesmo cliente cadastrado várias vezes.
+
+---
+
+# Benefícios da Qualidade de Dados
+
+- Decisões mais confiáveis;
+- Redução de riscos;
+- Melhor experiência do cliente;
+- Maior eficiência operacional;
+- Modelos de Inteligência Artificial mais precisos.
+
+---
+
+Glossário
+
+| Conceito | Definição |
+|---|---|
+| Data Quality | Qualidade e confiabilidade dos dados |
+| Data Governance | Processos e políticas para gerenciamento dos dados |
+| Data Lake | Armazenamento de grandes volumes de dados brutos |
+| Data Warehouse | Ambiente estruturado para análise de dados |
+| ETL | Extração, transformação e carregamento de dados |
+| ELT | Extração, carregamento e transformação de dados |
+| Metadata | Informações sobre os dados |
+| Data Lineage | Rastreamento da origem e transformação dos dados |
+| Pipeline | Fluxo automatizado de processamento |
+| Machine Learning | Modelos capazes de aprender padrões através dos dados |
+| MDM | Gestão de dados mestres para garantir visão única das informações |
+
+---
+
+Aplicação da Qualidade de Dados no Mercado Financeiro
+
+A qualidade dos dados possui papel estratégico no setor financeiro, onde decisões importantes são tomadas diariamente utilizando grandes volumes de informações
+
+Dados inconsistentes, incompletos ou desatualizados podem gerar impactos financeiros, riscos operacionais e prejudicar a experiência dos clientes
+
+ 
+Concessão de Crédito
+
+Modelos de análise de crédito dependem de dados confiáveis.
+
+Dados incorretos podem causar:
+
+- Aprovação inadequada de crédito;
+- Aumento da inadimplência;
+- Recusa indevida para clientes com bom perfil;
+- Cálculo incorreto de limites.
+
+A qualidade dos dados permite decisões mais precisas e redução de riscos.
+
+---
+
+Cadastro de Clientes
+
+Cadastros duplicados podem gerar:
+
+- Informações inconsistentes;
+- Dificuldade no atendimento;
+- Comunicação inadequada;
+- Ofertas duplicadas.
+
+Práticas de Data Quality e Master Data Management ajudam a criar uma visão única do cliente.
+
+
+Prevenção a Fraudes
+
+Modelos de Inteligência Artificial utilizados contra fraudes dependem de dados confiáveis.
+
+Dados ruins podem gerar:
+
+- Falsos positivos;
+- Falhas na identificação de padrões;
+- Redução da eficiência dos modelos.
+
+Quanto melhor a qualidade dos dados, maior a capacidade de detectar comportamentos suspeitos.
+
+
+
+Governança e Regulamentações
+
+Instituições financeiras precisam garantir:
+
+- Segurança das informações;
+- Controle de acesso;
+- Rastreabilidade;
+- Padronização dos dados;
+- Conformidade regulatória.
+
+A Governança de Dados é fundamental para garantir confiança e transparência.
+
+
+Personalização de Ofertas
+
+Dados confiáveis permitem criar experiências mais personalizadas:
+
+- Produtos adequados ao perfil do cliente;
+- Melhores recomendações;
+- Campanhas mais eficientes;
+- Relacionamento mais consultivo.
+
+
+Conclusão
+
+O desenvolvimento deste projeto demonstrou como a Inteligência Artificial pode ser utilizada como ferramenta de aprendizagem ativa, auxiliando na organização de conhecimento, análise de fontes e construção de materiais estruturados.
+
+A experiência reforçou a importância da engenharia de prompts e mostrou que a qualidade dos dados é um dos pilares fundamentais para projetos de Analytics, Machine Learning e Inteligência Artificial.
+
+No mercado financeiro, dados confiáveis representam vantagem estratégica, permitindo decisões mais seguras, redução de riscos e melhores experiências para os clientes.
